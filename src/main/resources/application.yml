@@ -1,0 +1,10 @@
+app:
+  domain-access:
+    allowed-domains:
+      - externalhrms.com
+      - externalpolicy.com
+
+    allowed-paths:
+      - /login
+      - /logout
+
