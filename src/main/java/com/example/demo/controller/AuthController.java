@@ -1,6 +1,6 @@
 package com.example.demo.controller;
 
-import com.example.demo.LoginRequest;
+import com.example.demo.dto.LoginRequest;
 import com.example.demo.service.JwtService;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.RequiredArgsConstructor;
@@ -30,13 +30,13 @@ public class AuthController {
         return Map.of("token", token);
     }
 
-    @GetMapping("/dashboard")
-    public String dashboard(HttpServletRequest request) {
-        return "Dashboard allowed on host: " + request.getServerName();
-    }
+@GetMapping("/dashboard")
+public String dashboard(HttpServletRequest request) {
+    return "Dashboard allowed on host: " + request.getServerName();
+}
 
-    @GetMapping("/logout")
-    public String logout() {
-        return "Logged out (JWT is stateless)";
-    }
+@GetMapping("/logout")
+public String logout() {
+    return "Logged out (JWT is stateless)";
+}
 }

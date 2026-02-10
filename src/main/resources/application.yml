@@ -1,10 +1,11 @@
 app:
   domain-access:
-    allowed-domains:
+    filter-domains:
       - externalhrms.com
       - externalpolicy.com
+      - localhost
 
-    allowed-paths:
+    filter-paths:
       - /login
       - /logout
 

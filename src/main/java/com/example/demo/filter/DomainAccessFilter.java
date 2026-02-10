@@ -4,17 +4,10 @@ import com.example.demo.service.DomainAccessService;
 import jakarta.servlet.*;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Component;
 
 import java.io.IOException;
 
-
-@Component
-@RequiredArgsConstructor
-public class DomainAccessFilter implements Filter {
-    private final DomainAccessService accessService;
-
+public record DomainAccessFilter(DomainAccessService accessService) implements Filter {
     @Override
     public void doFilter(ServletRequest request,
                          ServletResponse response,

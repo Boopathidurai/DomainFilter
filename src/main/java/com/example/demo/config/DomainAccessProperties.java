@@ -12,7 +12,7 @@ import java.util.List;
 @Setter
 public class DomainAccessProperties {
 
-    private List<String> allowedDomains = new ArrayList<>();
-    private List<String> allowedPaths = new ArrayList<>();
+    private List<String> filterDomains = new ArrayList<>();
+    private List<String> filterPaths = new ArrayList<>();
 
 }

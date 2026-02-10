@@ -12,13 +12,13 @@ public class DomainAccessService {
 
     public boolean isAccessAllowed(String host, String path) {
 
-        System.out.println("CONFIG: " + props.getAllowedDomains() + " | " + props.getAllowedPaths());
+        System.out.println("CONFIG: " + props.getFilterDomains() + " | " + props.getFilterPaths());
 
-        if (!props.getAllowedDomains().contains(host)) {
+        if (!props.getFilterDomains().contains(host)) {
             return true; // internal domain → allow all
         }
 
-        return props.getAllowedPaths()
+        return props.getFilterPaths()
                 .stream()
                 .anyMatch(path::startsWith);
     }
